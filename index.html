@@ -195,7 +195,17 @@ section.soft{background:var(--soft)}
 .ref-text > p:not(.eyebrow){color:var(--muted)}
 .ref-text > p b{color:var(--ink);font-weight:600}
 @media (max-width:820px){ .ref{grid-template-columns:1fr;gap:28px} }
-@media (prefers-reduced-motion: reduce){ .ref-shot{transition:none} .ref-shot:hover{transform:none} }
+.refs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;margin-top:8px}
+.ref-card{display:flex;flex-direction:column;gap:18px}
+.ref-cap{display:flex;flex-direction:column;align-items:flex-start;gap:6px}
+.ref-cap h3{font-family:var(--f-display);font-size:1.45rem;font-weight:500;margin:0}
+.ref-meta{font-size:.85rem;color:var(--accent);font-weight:500;margin:0}
+.ref-cap p:not(.ref-meta){color:var(--muted);margin:2px 0 4px}
+.ref-link{display:inline-flex;align-items:center;gap:6px;min-height:44px;color:var(--ink);font-weight:500;text-decoration:none;border-bottom:1px solid var(--ink)}
+.ref-link:hover span{transform:translateX(3px)}
+.ref-link span{transition:transform .2s ease}
+@media (max-width:820px){ .refs{grid-template-columns:1fr;gap:40px} }
+@media (prefers-reduced-motion: reduce){ .ref-shot{transition:none} .ref-shot:hover{transform:none} .ref-link span{transition:none} }
 
 /* Tarif */
 .price-wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:stretch}
@@ -392,21 +402,37 @@ footer a{color:var(--muted)}
   </section>
 
   <section class="block block-soft" id="realisation">
-    <div class="wrap ref">
-      <a class="ref-shot" href="https://latelierdesfetes.fr" target="_blank" rel="noopener" aria-label="Voir le site de L’Atelier des Fêtes (nouvel onglet)">
-        <span class="ref-bar" aria-hidden="true"><i></i><i></i><i></i><span>latelierdesfetes.fr</span></span>
-        <img src="/realisations/latelierdesfetes.jpg" srcset="/realisations/latelierdesfetes-600.jpg 600w, /realisations/latelierdesfetes.jpg 1200w" sizes="(min-width: 820px) 560px, 100vw" width="1200" height="819" alt="Page d’accueil du site de L’Atelier des Fêtes : une arche de ballons roses et dorés et le titre « Des fêtes avec une âme, des détails qui restent »" loading="lazy">
-      </a>
-      <div class="ref-text">
-        <p class="eyebrow">Réalisation</p>
-        <h2>Un vrai site, déjà en ligne</h2>
-        <p><b>L’Atelier des Fêtes</b>, décoratrice d’événements en Meuse. Son site présente ses créations, ses tarifs et ses avis Google. Ses clientes peuvent même composer leur décor en ligne et voir tout de suite le prix estimé.</p>
-        <ul class="incl">
-          <li>Galeries par type d’événement : mariage, anniversaire, baptême</li>
-          <li>Demande de devis et réservation de date</li>
-          <li>Pages pensées pour être trouvées sur Google en Meuse</li>
-        </ul>
-        <a class="btn btn-line" href="https://latelierdesfetes.fr" target="_blank" rel="noopener">Voir le site</a>
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow">Réalisations</p>
+        <h2>De vrais sites, déjà en ligne</h2>
+        <p>Des commerçants et artisans qui m’ont confié leur site. Cliquez pour les voir en vrai.</p>
+      </div>
+      <div class="refs">
+        <article class="ref-card">
+          <a class="ref-shot" href="https://latelierdesfetes.fr" target="_blank" rel="noopener" aria-label="Voir le site de L’Atelier des Fêtes (nouvel onglet)">
+            <span class="ref-bar" aria-hidden="true"><i></i><i></i><i></i><span>latelierdesfetes.fr</span></span>
+            <img src="/realisations/latelierdesfetes.jpg" srcset="/realisations/latelierdesfetes-600.jpg 600w, /realisations/latelierdesfetes.jpg 1200w" sizes="(min-width: 820px) 540px, 100vw" width="1200" height="819" alt="Page d’accueil du site de L’Atelier des Fêtes : une arche de ballons roses et dorés et le titre « Des fêtes avec une âme, des détails qui restent »" loading="lazy">
+          </a>
+          <div class="ref-cap">
+            <h3>L’Atelier des Fêtes</h3>
+            <p class="ref-meta">Décoration d’événements · Meuse</p>
+            <p>Galeries par événement, demande de devis, et un outil pour composer son décor en ligne avec le prix estimé.</p>
+            <a class="ref-link" href="https://latelierdesfetes.fr" target="_blank" rel="noopener">Voir le site <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+        <article class="ref-card">
+          <a class="ref-shot" href="https://bernardchristian.fr" target="_blank" rel="noopener" aria-label="Voir le site de Bernard Christian, électricien (nouvel onglet)">
+            <span class="ref-bar" aria-hidden="true"><i></i><i></i><i></i><span>bernardchristian.fr</span></span>
+            <img src="/realisations/bernardchristian.jpg" srcset="/realisations/bernardchristian-600.jpg 600w, /realisations/bernardchristian.jpg 1200w" sizes="(min-width: 820px) 540px, 100vw" width="1200" height="818" alt="Page d’accueil du site de Bernard Christian, électricien à Eschau : une ceinture à outils devant un tableau électrique et les boutons « Appeler » et « Demander un devis »" loading="lazy">
+          </a>
+          <div class="ref-cap">
+            <h3>Bernard Christian</h3>
+            <p class="ref-meta">Électricien · Eschau (Bas-Rhin)</p>
+            <p>Prestations détaillées, photos de ses chantiers, appel et demande de devis en un clic, et sa fiche Google suivie avec les avis.</p>
+            <a class="ref-link" href="https://bernardchristian.fr" target="_blank" rel="noopener">Voir le site <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
       </div>
     </div>
   </section>
@@ -527,7 +553,7 @@ footer a{color:var(--muted)}
       <h3>Données personnelles</h3>
       <p>Ce site n’utilise pas de cookies. Sa fréquentation peut être mesurée de façon anonyme, sans cookie, avec Cloudflare Web Analytics. Les aperçus de site envoyés par message passent par un lien court : nous enregistrons uniquement la date à laquelle l’aperçu est ouvert et si vous cliquez sur « Ce site me plaît », pour savoir s’il a été consulté. Les informations que vous envoyez par message ou par e-mail servent uniquement à vous répondre et à préparer votre aperçu. Elles sont conservées au plus 3 ans après notre dernier échange, sauf si vous devenez client. Vous pouvez demander à les consulter, les corriger ou les supprimer en écrivant à <span data-c="email">contact@pylomae.fr</span>. Vous pouvez aussi adresser une réclamation à la CNIL (cnil.fr).</p>
       <h3>Propriété intellectuelle</h3>
-      <p>Les textes et visuels de ce site appartiennent à PYLOMAE, sauf mention contraire. Les entreprises des modèles d’exemple sont fictives. L’Atelier des Fêtes est une vraie réalisation.</p>
+      <p>Les textes et visuels de ce site appartiennent à PYLOMAE, sauf mention contraire. Les entreprises des modèles d’exemple sont fictives. L’Atelier des Fêtes et Bernard Christian sont de vraies réalisations.</p>
     </div>
   </section>
 </main>
