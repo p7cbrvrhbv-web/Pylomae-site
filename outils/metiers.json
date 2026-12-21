@@ -63,6 +63,13 @@
     "nom": "Massages Sérénité"
   },
   {
+    "slug": "manucure",
+    "label": "Manucure",
+    "phrase": "une onglerie",
+    "hero": "https://images.unsplash.com/photo-1632345031435-8727f6897d53?auto=format&fit=crop&q=70&w=800&h=560&crop=entropy",
+    "nom": "Rose Poudre"
+  },
+  {
     "slug": "restaurant",
     "label": "Restaurant",
     "phrase": "un restaurant",

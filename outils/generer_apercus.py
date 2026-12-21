@@ -65,6 +65,7 @@ ICONS = {
     "rouleau": '<rect x="3" y="3" width="15" height="5" rx="1.5"/><path d="M18 5.5h2.5v5H12v3"/><rect x="10.5" y="13.5" width="3" height="7.5" rx="1"/>',
     "volant": '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.5"/><path d="M3.3 10.6l6.3 1"/><path d="M20.7 10.6l-6.3 1"/><path d="M12 14.5V21"/>',
     "patte": '<circle cx="5.5" cy="10" r="1.8"/><circle cx="9.5" cy="5.5" r="1.8"/><circle cx="14.5" cy="5.5" r="1.8"/><circle cx="18.5" cy="10" r="1.8"/><path d="M12 11.5c-3 0-5.5 3.6-5.5 6 0 1.6 1.3 2.5 2.8 2.5 1 0 1.7-.5 2.7-.5s1.7.5 2.7.5c1.5 0 2.8-.9 2.8-2.5 0-2.4-2.5-6-5.5-6z"/>',
+    "vernis": '<path d="M10 3h4v6h-4z"/><path d="M9 9h6a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2z"/><path d="M10 14h4"/>',
 }
 
 WA_PYLOMAE = "33651603705"  # WhatsApp d'Adrien : boutons « Ce site me plaît » et « Demander une modification »
@@ -441,6 +442,47 @@ METIERS = [
             ["1639162906614-0603b0ae95fd", "Séance de massage au calme"],
             ["1611073615830-9f76902c10fe", "Massage des mains"],
             ["1620733723572-11c53f73a416", "Bougies et serviettes dans la salle de massage"],
+        ],
+    },
+    {
+        "slug": "manucure", "label": "Manucure", "phrase": "une onglerie", "theme": "elegant", "icon": "vernis",
+        "nom": "Rose Poudre", "tel": "06 39 98 12 48", "kicker": "Onglerie et manucure",
+        "colors": {"brand": "#A04D66", "deep": "#2E1820", "soft": "#FBF3F5", "ink": "#2A1A20", "cta": "#FFFFFF"},
+        "tagline": "Des ongles soignés qui tiennent, à {ville}.",
+        "about_title": "Le salon",
+        "about": "{nom} vous accueille à {ville} pour la manucure, le vernis semi-permanent, la pose en gel et le nail art. Un travail minutieux, du matériel désinfecté à chaque cliente et des conseils pour garder de beaux ongles plus longtemps.",
+        "trust": ["Sur rendez-vous", "Matériel désinfecté", "Travail minutieux"],
+        "services_h2": "Nos prestations",
+        "services": [
+            ["Manucure", "Limage, soin des cuticules et des mains, pose de vernis."],
+            ["Vernis semi-permanent", "Une couleur brillante qui tient 2 à 3 semaines sans s’écailler."],
+            ["Pose en gel", "Pour renforcer ou rallonger l’ongle, forme et longueur au choix."],
+            ["Remplissage", "Toutes les 3 à 4 semaines, pour garder une pose nette."],
+            ["Nail art", "French, baby boomer, dessins ou strass, selon vos envies."],
+            ["Beauté des pieds", "Soin complet des pieds et pose de vernis."],
+        ],
+        "special_h2": "Des ongles qui durent", "special_p": "Une belle pose commence par une bonne préparation.", "special_style": "steps",
+        "special": [
+            ["Conseil", "Forme, longueur, couleur : on choisit ensemble ce qui vous va."],
+            ["Préparation", "Ongles limés et cuticules soignées, la base d’une pose qui tient."],
+            ["Pose", "Des produits professionnels et des gestes précis, sans abîmer l’ongle."],
+            ["Suivi", "Des conseils pour garder de beaux ongles jusqu’au prochain rendez-vous."],
+        ],
+        "gallery_title": "Nos réalisations", "gallery_note": "vos propres photos de vos réalisations",
+        "place_title": "Le salon", "place_text": "À {ville}, sur rendez-vous.",
+        "hours": [["Mardi au vendredi", "9 h 30 – 19 h"], ["Samedi", "9 h – 17 h"], ["Dimanche et lundi", "Fermé"]],
+        "faq": [
+            ["Combien de temps tient un vernis semi-permanent ?", "En général 2 à 3 semaines. Pour le retirer sans abîmer l’ongle, mieux vaut passer au salon."],
+            ["Semi-permanent ou gel, que choisir ?", "Le semi-permanent est une couleur posée sur l’ongle naturel. Le gel le renforce ou le rallonge : il convient aux ongles fragiles ou à celles qui veulent plus de longueur."],
+            ["Combien de temps dure un rendez-vous ?", "Environ 45 minutes pour un semi-permanent et 1 h 30 pour une pose complète en gel."],
+        ],
+        "contact_h2": "Prenez rendez-vous", "contact_p": "Appelez ou envoyez un message avec la prestation souhaitée et vos disponibilités.",
+        "cta": "Prendre rendez-vous", "sms": "Envoyer un message",
+        "photos": [
+            ["1632345031435-8727f6897d53", "Manucure au salon"],
+            ["1611073615830-9f76902c10fe", "Soin des mains"],
+            ["1512496015851-a90fb38ba796", "Produits de soin"],
+            ["1570172619644-dfd03ed5d881", "Cabine de soin"],
         ],
     },
     {
@@ -846,6 +888,17 @@ WIDGETS = {
             {"id": "nom", "label": "Votre prénom", "type": "text", "optional": True, "placeholder": "Votre prénom"},
         ],
     },
+    "manucure": {
+        "title": "Prendre rendez-vous", "intro": "Choisissez votre prestation et un créneau : nous vous confirmons le rendez-vous par SMS.",
+        "note": "Les créneaux suivent les horaires du salon. Le rendez-vous est confirmé par SMS.", "short": "Réserver", "submit": "Envoyer ma demande par SMS",
+        "smsIntro": "Bonjour, je souhaite prendre rendez-vous :",
+        "schedule": {**week([2, 3, 4, 5], [["09:30", "18:00"]]), 6: [["09:00", "16:00"]]},
+        "fields": [
+            {"id": "presta", "label": "Prestation", "type": "chips", "options": ["Manucure", "Semi-permanent", "Pose en gel", "Remplissage", "Nail art", "Beauté des pieds"]},
+            {"id": "jour", "label": "Jour", "type": "days"}, {"id": "heure", "label": "Heure", "type": "slots"},
+            {"id": "nom", "label": "Votre prénom", "type": "text", "optional": True, "placeholder": "Votre prénom"},
+        ],
+    },
     "restaurant": {
         "title": "Réserver une table", "intro": "Indiquez le nombre de personnes, le jour et l’heure : nous vous confirmons la réservation par SMS.",
         "note": "Les horaires proposés sont ceux du service. La réservation est confirmée par SMS.", "short": "Réserver", "submit": "Envoyer ma réservation par SMS",
@@ -959,6 +1012,14 @@ TARIFS = {
             ["À offrir", [["Bon cadeau", "selon le massage", "dès 35 €"]]],
         ],
     },
+    "manucure": {
+        "title": "Tarifs", "note": "Tarifs d’exemple : vos propres prestations et tarifs les remplaceront.",
+        "groups": [
+            ["Mains", [["Manucure", "30 min", "25 €"], ["Vernis semi-permanent", "45 min", "35 €"], ["Dépose", "15 min", "10 €"]]],
+            ["Gel", [["Pose complète en gel", "1 h 30", "55 €"], ["Remplissage", "1 h 15", "45 €"], ["French ou baby boomer", "En plus", "5 €"]]],
+            ["Pieds", [["Beauté des pieds", "45 min", "35 €"], ["Semi-permanent des pieds", "30 min", "28 €"]]],
+        ],
+    },
     "restaurant": {
         "title": "La carte", "note": "Carte d’exemple : vos plats et vos prix la remplaceront.",
         "highlight": ["Formule du midi", "Entrée et plat, ou plat et dessert, du mardi au samedi midi.", "18 €"],
@@ -1067,6 +1128,9 @@ AVIS = {
     "masseur": [["Claire V.", 5, "Je suis repartie complètement détendue. Le massage du dos a enfin dénoué mes épaules.", "il y a 2 semaines"],
                 ["Thomas R.", 5, "Très à l’écoute, pression parfaite. J’ai offert un bon cadeau à ma femme, elle a adoré.", "il y a 1 mois"],
                 ["Monique L.", 4, "Cabinet calme et très propre, un vrai moment pour soi.", "il y a 3 mois"]],
+    "manucure": [["Léa M.", 5, "Mon semi-permanent a tenu trois semaines sans un éclat. Travail très minutieux.", "il y a 2 semaines"],
+                 ["Samira K.", 5, "Pose en gel parfaite pour mon mariage, avec un baby boomer tout en douceur.", "il y a 1 mois"],
+                 ["Christine B.", 4, "Salon propre et accueil souriant. De bons conseils pour mes ongles fragiles.", "il y a 3 mois"]],
     "restaurant": [["Pierre D.", 5, "Formule du midi excellente et généreuse, service rapide. On y retourne chaque semaine.", "il y a 2 semaines"],
                    ["Amandine G.", 5, "Cuisine maison, produits frais et accueil adorable. Le dessert du jour vaut le détour !", "il y a 1 mois"],
                    ["François M.", 4, "Belle découverte, ambiance chaleureuse et prix raisonnables.", "il y a 3 mois"]],
@@ -1100,7 +1164,7 @@ def avis_html(slug):
 
 # Métiers où un avant / après parle de lui-même. L'aperçu montre le curseur avec une photo d'exemple
 # (« avant » = la même photo, ternie) ; il est retiré des vrais sites tant que le client n'a pas ses photos.
-AVANT_APRES = {"peintre", "paysagiste", "nettoyage", "menuisier", "coiffeur", "institut", "toiletteur"}
+AVANT_APRES = {"peintre", "paysagiste", "nettoyage", "menuisier", "coiffeur", "institut", "manucure", "toiletteur"}
 
 ARROWS = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg>'
 
@@ -1223,6 +1287,15 @@ GADGETS = {
                     ["Fatigué", "Pierres chaudes", "La chaleur détend les muscles et réchauffe tout le corps.", False],
                     ["Jambes lourdes", "Réflexologie plantaire", "Un travail sur les pieds qui soulage et détend le corps entier.", False],
                     ["Envie d’évasion", "Massage du monde", "Californien ou balinais, pour un vrai voyage le temps d’une heure.", False]]},
+    "manucure": {"kind": "pick", "title": "Quelle pose pour vos ongles ?",
+                 "intro": "Choisissez ce qui vous ressemble : voici ce que l’on vous conseillerait.",
+                 "note": "Conseils d’exemple : nous en parlons toujours avec vous avant la pose.",
+                 "options": [
+                     ["Ongles fragiles", "Gel sur ongle naturel", "Une fine couche de gel renforce l’ongle et l’empêche de casser, sans le rallonger.", False],
+                     ["Envie de couleur", "Vernis semi-permanent", "Brillant et sans éclat pendant 2 à 3 semaines, posé en 45 minutes.", False],
+                     ["Ongles courts", "Allongement en gel", "La longueur et la forme que vous voulez, même sur des ongles très courts.", False],
+                     ["Un événement", "Nail art", "French, baby boomer ou petits dessins assortis à votre tenue.", False],
+                     ["Peu de temps", "Manucure express", "Limage, cuticules et vernis classique en 20 minutes.", False]]},
     "paysagiste": {"kind": "pick", "auto": SEASON, "title": "Cette saison au jardin",
                    "intro": "Ce qu’il est bon de faire en ce moment. Touchez une saison pour voir les autres.",
                    "note": "Conseils d’exemple : vos propres conseils pourront les remplacer.",
@@ -1306,6 +1379,7 @@ VENIR = {
     "coiffeur": [["Stationnement", "Places gratuites devant le salon pendant 30 minutes."], ["Accès", "Salon de plain-pied, poussettes et fauteuils bienvenus."], ["À pied", "À 2 minutes de la place du centre."]],
     "institut": [["Stationnement", "Parking gratuit à 50 m."], ["Accès", "Institut de plain-pied, cabine accessible."], ["Avant votre soin", "Arrivez 5 minutes en avance pour vous installer."]],
     "masseur": [["Stationnement", "Parking gratuit à proximité."], ["Avant votre massage", "Évitez un repas copieux juste avant la séance."], ["Tenue", "Rien à prévoir : serviettes et linge sont fournis."]],
+    "manucure": [["Stationnement", "Places gratuites devant le salon."], ["Accès", "Salon de plain-pied, entrée côté rue."], ["Avant votre rendez-vous", "Vous avez déjà un vernis ? Dites-le-nous, nous prévoyons la dépose."]],
     "restaurant": [["Stationnement", "Parking public juste en face, gratuit le soir."], ["Accès", "Salle de plain-pied, terrasse aux beaux jours."], ["Groupes", "Jusqu’à 30 personnes sur réservation."]],
     "boulangerie": [["Stationnement", "Arrêt minute devant la boutique."], ["Commandes", "Retrait au comptoir, sans attendre la file."], ["Le dimanche", "Ouvert le matin, pensez à réserver vos gâteaux."]],
     "fleuriste": [["Stationnement", "Arrêt minute devant la boutique."], ["Livraison", "Livraison en ville et dans les communes voisines."], ["Accès", "Boutique de plain-pied."]],
