@@ -1,0 +1,160 @@
+{
+ "slug": "manucure",
+ "label": "Manucure",
+ "kicker": "Onglerie et manucure",
+ "tagline": "Des ongles soignés qui tiennent, à {ville}.",
+ "about_title": "Le salon",
+ "about": "{nom} vous accueille à {ville} pour la manucure, le vernis semi-permanent, la pose en gel et le nail art. Un travail minutieux, du matériel désinfecté à chaque cliente et des conseils pour garder de beaux ongles plus longtemps.",
+ "trust": [
+  "Sur rendez-vous",
+  "Matériel désinfecté",
+  "Travail minutieux"
+ ],
+ "services_h2": "Nos prestations",
+ "services": [
+  [
+   "Manucure",
+   "Limage, soin des cuticules et des mains, pose de vernis."
+  ],
+  [
+   "Vernis semi-permanent",
+   "Une couleur brillante qui tient 2 à 3 semaines sans s’écailler."
+  ],
+  [
+   "Pose en gel",
+   "Pour renforcer ou rallonger l’ongle, forme et longueur au choix."
+  ],
+  [
+   "Remplissage",
+   "Toutes les 3 à 4 semaines, pour garder une pose nette."
+  ],
+  [
+   "Nail art",
+   "French, baby boomer, dessins ou strass, selon vos envies."
+  ],
+  [
+   "Beauté des pieds",
+   "Soin complet des pieds et pose de vernis."
+  ]
+ ],
+ "tarifs": {
+  "title": "Tarifs",
+  "note": "",
+  "groups": [
+   [
+    "Mains",
+    [
+     [
+      "Manucure",
+      "30 min",
+      "25 €"
+     ],
+     [
+      "Vernis semi-permanent",
+      "45 min",
+      "35 €"
+     ],
+     [
+      "Dépose",
+      "15 min",
+      "10 €"
+     ]
+    ]
+   ],
+   [
+    "Gel",
+    [
+     [
+      "Pose complète en gel",
+      "1 h 30",
+      "55 €"
+     ],
+     [
+      "Remplissage",
+      "1 h 15",
+      "45 €"
+     ],
+     [
+      "French ou baby boomer",
+      "En plus",
+      "5 €"
+     ]
+    ]
+   ],
+   [
+    "Pieds",
+    [
+     [
+      "Beauté des pieds",
+      "45 min",
+      "35 €"
+     ],
+     [
+      "Semi-permanent des pieds",
+      "30 min",
+      "28 €"
+     ]
+    ]
+   ]
+  ],
+  "highlight": null
+ },
+ "special_h2": "Des ongles qui durent",
+ "special_p": "Une belle pose commence par une bonne préparation.",
+ "special": [
+  [
+   "Conseil",
+   "Forme, longueur, couleur : on choisit ensemble ce qui vous va."
+  ],
+  [
+   "Préparation",
+   "Ongles limés et cuticules soignées, la base d’une pose qui tient."
+  ],
+  [
+   "Pose",
+   "Des produits professionnels et des gestes précis, sans abîmer l’ongle."
+  ],
+  [
+   "Suivi",
+   "Des conseils pour garder de beaux ongles jusqu’au prochain rendez-vous."
+  ]
+ ],
+ "special_style": "steps",
+ "gallery_title": "Nos réalisations",
+ "place_title": "Le salon",
+ "place_text": "À {ville}, sur rendez-vous.",
+ "hours": [
+  [
+   "Mardi au vendredi",
+   "9 h 30 – 19 h"
+  ],
+  [
+   "Samedi",
+   "9 h – 17 h"
+  ],
+  [
+   "Dimanche et lundi",
+   "Fermé"
+  ]
+ ],
+ "faq": [
+  [
+   "Combien de temps tient un vernis semi-permanent ?",
+   "En général 2 à 3 semaines. Pour le retirer sans abîmer l’ongle, mieux vaut passer au salon."
+  ],
+  [
+   "Semi-permanent ou gel, que choisir ?",
+   "Le semi-permanent est une couleur posée sur l’ongle naturel. Le gel le renforce ou le rallonge : il convient aux ongles fragiles ou à celles qui veulent plus de longueur."
+  ],
+  [
+   "Combien de temps dure un rendez-vous ?",
+   "Environ 45 minutes pour un semi-permanent et 1 h 30 pour une pose complète en gel."
+  ]
+ ],
+ "contact_h2": "Prenez rendez-vous",
+ "contact_p": "Appelez ou envoyez un message avec la prestation souhaitée et vos disponibilités.",
+ "cta": "Prendre rendez-vous",
+ "sms": "Envoyer un message",
+ "tarifs_class": "",
+ "demo_tel": "0639981248"
+}
